@@ -1,5 +1,5 @@
 # rpi-uno-kart
-![Kart Image](Media/pictures/prototype.jpg)
+![Kart Image](media/pictures/prototype.jpg)
 ## Overview
 
 This project explores design and development of a small scale autonomous vehicle using:
